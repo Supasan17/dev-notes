@@ -11,3 +11,7 @@ This repo uses **Git Flow**:
 - `main` holds released notes.
 - `develop` collects finished work.
 - New notes go on `feature/<topic>` branches and are merged into `develop` by pull request.
+
+## Notes
+
+- [Git](git.md): undo a commit, merge vs rebase, amend, stop tracking a file, stash
